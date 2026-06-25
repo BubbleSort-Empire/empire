@@ -1,0 +1,15 @@
+<div class="row episode-row">
+    <div class="col-md-12">
+        <a href="{{ .Permalink }}">
+            <h4>{{ .Render "view-list-title-aggregated" }}</h4>
+        </a>
+        {{ .Render "view-list-components-publish" }}
+        <div class="row">
+            {{ .Render "view-list-components-art" }}
+            <div class="col-md-8">
+                {{ .Render "view-list-components-episode-details" }}
+            </div>
+        </div>
+        {{ .Render "view-audio-player" }}
+    </div>
+</div>
