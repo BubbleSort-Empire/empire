@@ -1,9 +1,9 @@
 {{ define "main" }}
-{{ .Render "pageHeader" }}
+{{ .Render "view-page-header" }}
 {{ $paginator := .Paginate .Pages.ByDate.Reverse }}
 
 {{ range $paginator.Pages }}
-    {{ .Render "listItems/listItem" }}
+    {{ .Render "view-list-item" }}
 {{ end }}
 
 {{ partial "pagination.html" . }}
