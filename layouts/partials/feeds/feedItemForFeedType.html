@@ -17,9 +17,12 @@
 	{{ $showTitle = printf "%s: " .episode.CurrentSection.Title }}
 {{- end -}}
 
-{{- if .episode.Params.seasonNumber -}}
+{{- /* Season-only episodes (recaps, specials) set episodeNumber = "" and get just "S01 " */ -}}
+{{- if and .episode.Params.seasonNumber .episode.Params.episodeNumber -}}
 	{{ $numbering = printf "S%sE%s " .episode.Params.seasonNumber .episode.Params.episodeNumber }}
-{{- else -}}
+{{- else if .episode.Params.seasonNumber -}}
+	{{ $numbering = printf "S%s " .episode.Params.seasonNumber }}
+{{- else if .episode.Params.episodeNumber -}}
 	{{ $numbering = printf "%s " .episode.Params.episodeNumber }}
 {{- end -}}
 
