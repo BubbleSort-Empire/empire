@@ -1,5 +1,5 @@
 {{- $podcasts := (where .Site.Pages "Type" "podcast") -}}
-{{- $aggregatedPodcasts := (where .Site.Pages "Type" "aggregatedPodcast") -}}
+{{- $aggregatedPodcasts := (where .Site.Pages "Type" "aggregatedpodcast") -}}
 {{- $shows := (sort (union $podcasts $aggregatedPodcasts) ".Params.title" "asc") -}}
 {{- $hostedShows := where $shows "Params.hosts" "intersect" (slice .File.BaseFileName) -}}
 
