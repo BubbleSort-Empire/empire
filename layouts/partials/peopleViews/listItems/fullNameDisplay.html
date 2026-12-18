@@ -1,6 +1,6 @@
 {{- $fullName := partial "peopleViews/fullName" . -}}
 
-{{- if or (and (ne .Params.title $fullName) (ne .Params.title "")) (ne .Params.preferredDisplayNameShort "") -}}
+{{- if or (and (ne .Title $fullName) (ne .Title "")) (ne .Params.preferredDisplayNameShort "") -}}
     <h6>{{ $fullName }}</h6>
 {{- end -}}
 
