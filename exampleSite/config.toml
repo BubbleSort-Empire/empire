@@ -62,9 +62,10 @@ theme = "empire"
     isPlainText = true
   [outputFormats.showslist]
     mediaType = "text/html"
-    baseName = "index"
+    # "shows/index" puts the list at /<section>/shows/ (and /shows/ for the home page).
+    # Hugo 0.172 moved `path = "shows"` output to /shows/<section>/, so don't use path here.
+    baseName = "shows/index"
     isPlainText = false
-    path = "shows"
   [outputFormats.search]
     mediaType = "text/html"
     baseName = "index"

@@ -1,6 +1,6 @@
 +++
 # These values should not be changed
-type = "aggregatedPodcast"
+type = "aggregatedpodcast"
 # ----------------------------------
 
 # Use these parameters to customize the "Sort By" button,

@@ -10,7 +10,7 @@
             <div class="col-md-6">
                 <h1>Welcome to {{ .Site.Title}}</h1>
                 <p>{{ .Site.Params.Description }}</p>
-                <h5>Currently viewing episodes from all {{ with  .OutputFormats.Get "showslist" -}} <a href="{{ .RelPermalink }}">Shows</a>{{- end }}</h5>
+                <h5>Currently viewing episodes from all {{ with  .OutputFormats.Get "showslist" -}} <a href="{{ strings.TrimSuffix "index.html" .RelPermalink }}">Shows</a>{{- end }}</h5>
 				<div class="connect-list">
 					<p><small>Contact or Connect With Us:</small></p>
 				</div>
